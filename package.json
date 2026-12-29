@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "cheerio": "1.0.0-rc.5",
-    "data-uri-to-buffer": "^8.0.0",
+    "data-uri-to-buffer": "^8.0.1",
     "github-contributions-canvas": "^0.8.0",
     "lodash": "^4.18.1",
     "next": "^16.4.2",
